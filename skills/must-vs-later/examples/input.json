@@ -1,0 +1,9 @@
+{
+  "source": "Reject a mismatched total. Redesign the settings page.",
+  "keep": [
+    "Reject a mismatched total"
+  ],
+  "cut": [
+    "Redesign the settings page"
+  ]
+}
